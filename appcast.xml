@@ -5,6 +5,15 @@
     <link>https://github.com/vereintech/notetaker-releases</link>
     <language>id</language>
     <item>
+      <title>Notetaker 0.3.9</title>
+      <pubDate>Wed, 09 Dec 2026 12:49:36 GMT</pubDate>
+      <sparkle:version>0.3.9</sparkle:version>
+      <sparkle:shortVersionString>0.3.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;color:#1d1d1f}@media (prefers-color-scheme:dark){body{color:#e8e8ea}}ul{padding-left:18px}</style><ul><li>Mikrofon dinaikkan ke 75% saat rekaman dimulai (suara tidak lagi pelan)</li><li>Tombol Login ulang saat Tes koneksi Claude/Codex CLI gagal</li></ul>]]></description>
+      <enclosure url="https://github.com/vereintech/notetaker-releases/releases/download/v0.3.9/Notetaker-0.3.9.zip" type="application/octet-stream" sparkle:edSignature="kfQry+AgbS6jpaRsjKRRawlZkirzHj2supo2SDIsp962oiCWx5ZGIynhU5qrPo2XWnc+vkEZXMUbkjGbT6YXBA==" length="17138051" />
+    </item>
+    <item>
       <title>Notetaker 0.3.8</title>
       <pubDate>Tue, 24 Nov 2026 05:58:35 GMT</pubDate>
       <sparkle:version>0.3.8</sparkle:version>
