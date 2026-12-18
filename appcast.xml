@@ -5,6 +5,15 @@
     <link>https://github.com/vereintech/notetaker-releases</link>
     <language>id</language>
     <item>
+      <title>Notetaker 0.3.10</title>
+      <pubDate>Fri, 18 Dec 2026 09:57:44 GMT</pubDate>
+      <sparkle:version>0.3.10</sparkle:version>
+      <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;color:#1d1d1f}@media (prefers-color-scheme:dark){body{color:#e8e8ea}}ul{padding-left:18px}</style><ul><li>Kamu bisa memilih model yang berbeda untuk merapikan transkrip dan membuat ringkasan di Pengaturan → AI. Setiap model bisa dites terpisah. Pilihan model sebelumnya tetap berlaku untuk keduanya sampai kamu mengubahnya.</li></ul>]]></description>
+      <enclosure url="https://github.com/vereintech/notetaker-releases/releases/download/v0.3.10/Notetaker-0.3.10.zip" type="application/octet-stream" sparkle:edSignature="CkebCZiCk5b4l43GdHZvWGiV2ZtfoTVXtwKVR5PIPqtt2Ppiok5RO8rwW8TpRZ4E5hj0rMUBu4eCyTK4Rj85BA==" length="17143235" />
+    </item>
+    <item>
       <title>Notetaker 0.3.9</title>
       <pubDate>Wed, 09 Dec 2026 12:49:36 GMT</pubDate>
       <sparkle:version>0.3.9</sparkle:version>
